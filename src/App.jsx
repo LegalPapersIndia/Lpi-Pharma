@@ -1,4 +1,4 @@
-// App.jsx
+// App.jsx (Updated)
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
@@ -8,19 +8,21 @@ import AboutUsPage from './Pages/AboutPage';
 import OurInnovations from './Pages/InnovationsPage';
 import Team from './Pages/TeamPage';
 import BecomeDistributor from './Pages/BecomeDistributorPage';
-import DiseaseAndCure from './Pages/DiseaseAndCurePage.jsx';
-import ContactUs from './Pages/ContactUsPage.jsx';
+import DiseaseAndCure from './Pages/DiseaseAndCurePage';
+import ContactUs from './Pages/ContactUsPage';
 import Navbar from './components/Navbar'; 
 import Footer from './components/Footer'; 
+import ScrollToTop from './components/ScrollToTop';  
 
 const App = () => {
   return (
     <Router>
       <div className="min-h-screen flex flex-col">
-        {/* Navbar fixed on all pages */}
         <Navbar />
 
-        {/* Main Content */}
+        {/* Yeh line add kar de → har route change pe top pe jayega */}
+        <ScrollToTop />
+
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<Home />} />
@@ -31,7 +33,6 @@ const App = () => {
             <Route path="/disease-cure" element={<DiseaseAndCure />} />
             <Route path="/contact" element={<ContactUs />} />
             
-            {/* Optional: 404 Page */}
             <Route path="*" element={
               <div className="h-screen flex items-center justify-center text-4xl text-gray-500">
                 404 - Page Not Found
@@ -40,7 +41,6 @@ const App = () => {
           </Routes>
         </main>
 
-        {/* Footer (optional) */}
         <Footer />
       </div>
     </Router>
