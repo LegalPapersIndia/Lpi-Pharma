@@ -11,14 +11,12 @@ import BecomeDistributor from '../components/BecomeDistributor'
 const Home = () => {
   return (
     <>
-    <Navbar />
     <HeroBanner />
     <Process />
     <OurInnovations />
     <Team />
     <WhyUs  />
     <BecomeDistributor />
-    <Footer />
     </>
   )
 }
