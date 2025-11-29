@@ -7,12 +7,12 @@ import Home from './Pages/Home';
 import AboutUsPage from './Pages/AboutPage';
 import OurInnovations from './Pages/InnovationsPage';
 import Team from './Pages/TeamPage';
-import BecomeDistributor from './Pages/BecomeDistributorPage';
-import DiseaseAndCure from './Pages/DiseaseAndCurePage';
+import BecomeDistributor from './Pages/BecomePartner';
 import ContactUs from './Pages/ContactUsPage';
 import Navbar from './components/Navbar'; 
 import Footer from './components/Footer'; 
 import ScrollToTop from './components/ScrollToTop';  
+import DiseasesAndSolutionsPage from './Pages/DiseaseAndCurePage';
 
 const App = () => {
   return (
@@ -30,7 +30,7 @@ const App = () => {
             <Route path="/innovations" element={<OurInnovations />} />
             <Route path="/team" element={<Team />} />
             <Route path="/become-distributor" element={<BecomeDistributor />} />
-            <Route path="/disease-cure" element={<DiseaseAndCure />} />
+            <Route path="/disease-cure" element={<DiseasesAndSolutionsPage />} />
             <Route path="/contact" element={<ContactUs />} />
             
             <Route path="*" element={
